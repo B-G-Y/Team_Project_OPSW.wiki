@@ -3,7 +3,7 @@
 
 대학교 팀프로젝트로, Kakao i Open Builder와 파이썬으로 만든 채팅 봇입니다.
 -----
-# 팀프로젝트 인원
+## 팀프로젝트 인원
 * [김도영](https://github.com/DaeguKIng)
 * [김석현](https://github.com/karist123)
 * [배경윤](https://github.com/B-G-Y)
