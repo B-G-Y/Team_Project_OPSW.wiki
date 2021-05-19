@@ -1,7 +1,7 @@
 -----
 # 실생활 정보 제공 KakaoChatBot
 
-##대학교 팀프로젝트로, Kakao i Open Builder와 파이썬으로 만든 채팅 봇입니다.
+### 대학교 팀프로젝트로, Kakao i Open Builder와 파이썬으로 만든 채팅 봇입니다.
 
 ## 팀프로젝트 인원
 * [김도영](https://github.com/DaeguKIng)
