@@ -14,7 +14,7 @@
 * [PyCharm](https://www.jetbrains.com/pycharm/) : 파이썬IDE
 * [Kakao i Open Builder](https://i.kakao.com/) : 개발 플랫폼
 
-##구현하고자 하는 기능들
+## 구현하고자 하는 기능들
 * 각 주제별 몇가지 뉴스들 제공
 * 각 나라별 환율에 대한 정보
 * 오늘의 운세
