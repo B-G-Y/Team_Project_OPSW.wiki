@@ -19,31 +19,31 @@
 
 ### 1. 각 주제별 몇가지 뉴스들 제공
 
-![test](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/test_picture1.jpg)
+![test](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/news_gif.gif)
 
 - 정치 / 경제 / 사회 장르에 대한 실시간 헤드라인 TOP 3 뉴스를 표시
 
 ### 2. 각 나라별 환율에 대한 정보
 
-![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/test_picture1.jpg)
+![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/exchange_gif.gif)
 
 - 일본 / 미국 / 중국 각 나라에 대한 실시간 환율 및 그래프 표시
 
 ### 3. 오늘의 운세
 
-![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/test_picture1.jpg)
+![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/lcuky_gif.gif)
 
 - 쥐띠 / 소띠 / 범띠 등 12개의 각 띠 별 오늘의 운세 출력
 
 ### 4. 음악 인기차트
 
-![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/test_picture1.jpg)
+![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/music_gif.gif)
 
 - 24H / 일간 / 주간 실시간 인기 차트 TOP 3 음악 표시
 
 ### 5. 코로나 관련 정보 서비스
 
-![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/test_picture1.jpg)
+![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/covid_19_gif.gif)
 
 - '발생동향' 선택 시, 누적확진자, 사망자 및 오늘 추가 환자 수 등의 현황을 출력
 
