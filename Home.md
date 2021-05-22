@@ -31,7 +31,7 @@
 
 ### 3. 오늘의 운세
 
-![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/lcuky_gif.gif)
+![](https://github.com/B-G-Y/Team_Project_OPSW/blob/master/docs/lucky_gif.gif)
 
 - 쥐띠 / 소띠 / 범띠 등 12개의 각 띠 별 오늘의 운세 출력
 
